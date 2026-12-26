@@ -12,6 +12,8 @@
   <img src="docs/media/klevel_mcts_demo.gif" alt="Belief-Space K-Level MCTS v2.0 C++17 6-Scene Demo" width="900" />
 </p>
 
+> **Full 1080p 6-Scene Replay:** [Watch on YouTube](https://youtu.be/dS9AHIJIwx8) · **Pure C++17 v2.0 Source Package:** [Gumroad (`$29` Launch Price)](https://gumroadalbert.gumroad.com/l/belief-klevel-mcts-v2-cpp17)
+
 ---
 
 ## Why Most K-Level MCTS Demos Break Under Ablation
